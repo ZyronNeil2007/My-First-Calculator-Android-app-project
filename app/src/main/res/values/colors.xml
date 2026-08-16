@@ -3,13 +3,40 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <!-- Modern Calculator Palette -->
-    <color name="calc_background">#17171C</color>
-    <color name="calc_display_text">#FFFFFF</color>
-    <color name="calc_btn_num">#2E2F3E</color>
-    <color name="calc_btn_num_text">#FFFFFF</color>
-    <color name="calc_btn_op">#4B5EFC</color>
-    <color name="calc_btn_op_text">#FFFFFF</color>
-    <color name="calc_btn_functional">#4E505F</color>
-    <color name="calc_btn_functional_text">#FFFFFF</color>
+    <!-- ─── macOS 26 System Backgrounds ─────────────────────────────────── -->
+    <!-- Apple's canonical dark background: #1C1C1E -->
+    <color name="calc_background">#1C1C1E</color>
+    <!-- Slightly elevated surface for the display panel glass -->
+    <color name="calc_display_glass">#28282C</color>
+    <!-- Highlight border on top of the glass panel -->
+    <color name="calc_display_glass_border">#4DFFFFFF</color>
+
+    <!-- ─── Display Typography ───────────────────────────────────────────── -->
+    <color name="calc_display_text">#FFFFFFFF</color>
+    <color name="calc_formula_text">#80FFFFFF</color>
+
+    <!-- ─── Number Buttons — translucent dark glass ──────────────────────── -->
+    <color name="calc_btn_num">#3A3A3E</color>
+    <color name="calc_btn_num_pressed">#505054</color>
+    <color name="calc_btn_num_text">#FFFFFFFF</color>
+    <color name="calc_btn_num_ripple">#33FFFFFF</color>
+
+    <!-- ─── Operator Buttons — macOS accent blue ─────────────────────────── -->
+    <!-- Authentic macOS/iOS system blue: #007AFF -->
+    <color name="calc_btn_op">#007AFF</color>
+    <color name="calc_btn_op_pressed">#3399FF</color>
+    <color name="calc_btn_op_text">#FFFFFFFF</color>
+    <color name="calc_btn_op_ripple">#40FFFFFF</color>
+
+    <!-- ─── Functional Buttons — medium-gray glass (C, ⌫, %) ────────────── -->
+    <color name="calc_btn_functional">#636366</color>
+    <color name="calc_btn_functional_pressed">#7C7C80</color>
+    <color name="calc_btn_functional_text">#FFFFFFFF</color>
+    <color name="calc_btn_functional_ripple">#33FFFFFF</color>
+
+    <!-- ─── Equals Button — vibrant blue accent ──────────────────────────── -->
+    <color name="calc_btn_equal">#0A84FF</color>
+    <color name="calc_btn_equal_pressed">#409CFF</color>
+    <color name="calc_btn_equal_text">#FFFFFFFF</color>
+    <color name="calc_btn_equal_ripple">#50FFFFFF</color>
 </resources>

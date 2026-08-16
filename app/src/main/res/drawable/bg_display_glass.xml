@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    macOS 26 Liquid Glass display panel.
+    Layered approach:
+      1. Solid elevated-surface base (#28282C)
+      2. Subtle gradient overlay — lighter at top, transparent at bottom
+      3. 1dp top + left highlight stroke (30% white) for the glass rim
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Base glass layer -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/calc_display_glass" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+
+    <!-- Gradient sheen — top-to-bottom lightening -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#18FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:type="linear" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+
+    <!-- Top-edge highlight rim (inset bottom so only top/sides show) -->
+    <item android:bottom="18dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#00000000" />
+            <stroke
+                android:width="1dp"
+                android:color="@color/calc_display_glass_border" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+
+</layer-list>

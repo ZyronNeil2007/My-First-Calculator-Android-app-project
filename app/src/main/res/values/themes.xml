@@ -1,17 +1,19 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+    <!-- Base application theme — macOS 26 dark system -->
     <style name="Theme.MyFirstAppProject" parent="Theme.MaterialComponents.DayNight.NoActionBar">
-        <!-- Primary brand color. -->
+        <!-- Primary brand color — macOS system blue -->
         <item name="colorPrimary">@color/calc_btn_op</item>
         <item name="colorPrimaryVariant">@color/calc_btn_op</item>
         <item name="colorOnPrimary">@color/white</item>
-        <!-- Secondary brand color. -->
+        <!-- Secondary — functional gray -->
         <item name="colorSecondary">@color/calc_btn_functional</item>
         <item name="colorSecondaryVariant">@color/calc_btn_functional</item>
         <item name="colorOnSecondary">@color/white</item>
-        <!-- Status bar color. -->
-        <item name="android:statusBarColor">@color/calc_background</item>
+        <!-- Transparent status bar — edge-to-edge macOS feel -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:windowBackground">@color/calc_background</item>
-        <!-- Customize your theme here. -->
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <!-- Global ripple override -->
+        <item name="colorControlHighlight">#1AFFFFFF</item>
     </style>
 </resources>
